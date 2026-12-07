@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAS Trading — مركز التطبيقات</title>
+<style>
+:root{--gold:#d4af37;--gold2:#f2d675;--bg:#0a0a0a;--card:#141414;--txt:#f5f5f5;--muted:#a8a8a8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+header{padding:34px 20px 18px;text-align:center;border-bottom:1px solid #2a2417}
+h1{margin:0;font-size:26px;color:var(--gold);letter-spacing:.5px}
+.sub{color:var(--muted);font-size:14px;margin-top:6px}
+main{max-width:720px;margin:0 auto;padding:22px 18px 40px}
+.card{background:var(--card);border:1px solid #2a2417;border-radius:14px;padding:18px;margin-bottom:14px}
+.card h2{margin:0 0 6px;font-size:18px;color:var(--gold2)}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.badge{display:inline-block;margin-top:10px;font-size:12px;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:2px 10px}
+footer{text-align:center;color:#6f6f6f;font-size:12px;padding:18px}
+</style>
+</head>
+<body>
+<header>
+  <h1>MAS TRADING</h1>
+  <div class="sub">مركز التطبيقات — صفحة تجريبية على استضافة مجانية</div>
+</header>
+<main>
+  <div class="card">
+    <h2>محلل فواتير السمسرة</h2>
+    <p>تطبيق يقرأ فواتير أسطول وتايكون ويحسب المتوسط والتكلفة ونقطة التعادل والأرباح — ويعمل على الموبايل بدون إنترنت.</p>
+    <span class="badge">قيد النشر</span>
+  </div>
+  <div class="card">
+    <h2>هذه الصفحة</h2>
+    <p>صفحة واحدة مكتوبة بـ HTML تعمل من أي متصفح على الموبايل، بدون سيرفر وبدون تكلفة. أي تطبيق آخر يتضاف هنا بنفس الطريقة.</p>
+  </div>
+  <div class="card">
+    <h2>حالة الاتصال</h2>
+    <p id="net">—</p>
+  </div>
+</main>
+<footer>MAS Trading</footer>
+<script>
+document.getElementById('net').textContent = navigator.onLine ? 'الصفحة محمّلة من الإنترنت — التطبيقات المضافة تعمل حتى بدون اتصال بعد أول فتح.' : 'الصفحة تعمل الآن بدون إنترنت.';
+</script>
+</body>
+</html>
